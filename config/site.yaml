@@ -1,0 +1,32 @@
+# The home page of the GitHub Pages site (docs/index.html), made by:
+#   python scripts/site_index.py
+# One entry per valley. Pages are paths inside docs/ (made by scripts/deploy_pages.py);
+# data are https links to the Zenodo records. status: live (links shown) or coming (listed,
+# no links yet). Edit in a UTF-8 editor; accents and Ñ are kept.
+title: "SDG13-HND-FLOOD: Homes above the water"
+intro: >-
+  Open flood maps of Honduran valleys: where the water came in recent storms, how deep it
+  was, and how high to build so homes stay above it. Free to use, with every map's data and
+  code open.
+theme: night                  # night | paper | dark | one of config/themes.yaml
+valleys:
+  - name: Sula Valley
+    region: Cortés, Yoro and Atlántida
+    blurb: >-
+      The lowland of the Ulúa and Chamelecón rivers: San Pedro Sula, La Lima, Choloma, El
+      Progreso. Storms Eta and Iota (2020) and Sara (2024).
+    status: live
+    pages:
+      - {label: "Flood profile", href: "sula/"}
+      - {label: "Above the water: how high to build", href: "sula/floor.html"}
+    data:
+      - {label: "Flood profile data", url: "https://doi.org/10.5281/zenodo.25059134"}
+      - {label: "Above the water data", url: "https://doi.org/10.5281/zenodo.25060483"}
+  - name: Aguán Valley
+    region: Colón and Yoro
+    blurb: The valley of the Aguán river, from Olanchito to the coast.
+    status: coming
+  - name: Choloma
+    region: Cortés
+    blurb: A close-up of Choloma and its river, after Sara (2024).
+    status: coming

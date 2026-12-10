@@ -11,7 +11,7 @@ so homes stay above it.
 | [Flood profile](index.html) | The valley's height, the height above the nearest river, the flood water seen by satellite in each storm, its estimated depth, and how the storms compare. |
 | [Above the water](floor.html) | How high to raise the floor so it stays dry in floods like these. Move the freeboard and see the map change. |
 
-Both pages work on phones and computers, and offline: save the page and open it without
+Each page links to the other, and to the list of all valleys. Both pages work on phones and computers, and offline: save the page and open it without
 internet.
 
 ## How to use them
